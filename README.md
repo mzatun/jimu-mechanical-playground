@@ -87,3 +87,13 @@ npx serve .
 
 - GitHub：<https://github.com/mzatun>
 - 个人主页：<https://mzatun.github.io/>
+---
+
+## 🏷️ 推荐 GitHub Topics（提升搜索曝光）
+
+> 进入本仓库 **Settings → Topics**（或右侧 About 栏点 ⚙️ 编辑），把下面这行关键词整体粘进去即可一键设置：
+>
+> `threejs, 3d, webgl, education, mechanical-engineering, physics, interactive, stem, kids-coding, animation`
+>
+> <small>这些词覆盖 GIS / 遥感 / 教学 / AI 方向的高频搜索词，来自对同类高曝光仓库的检索整理。</small>
+
